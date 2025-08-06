@@ -1,0 +1,29 @@
+# Игнорирование папки data полностью
+data/
+
+# Файлы окружения
+.env
+.env.local
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Файлы сборки
+build/
+dist/
+*.egg-info/
